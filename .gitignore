@@ -1,0 +1,12 @@
+.env
+.env.*
+.aws/
+credentials
+credentials.csv
+*accessKeys*.csv
+__pycache__/
+*.pyc
+venv/
+.venv/
+*.pdf
+*.mp4
